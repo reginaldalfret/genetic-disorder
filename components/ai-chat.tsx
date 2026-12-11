@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Interactive AI chat assistant component for genetic disorder Q&A.
+ */
 
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
