@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Interactive symptom checker component for matching genetic disorders.
+ */
 
 import { useMemo, useState } from "react"
 import { disorders, allSymptoms, type Disorder } from "@/data/disorders"
