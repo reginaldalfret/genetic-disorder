@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Structured dataset and TypeScript definitions for genetic disorders.
+ */
 export type Disorder = {
   id: string
   name: string
