@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Hero section component featuring DNA visual presentation.
+ */
 
 import { useEffect, useRef } from "react"
 import { Button } from "@/components/ui/button"
