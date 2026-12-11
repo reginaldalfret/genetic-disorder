@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Root Next.js App Router layout with metadata and theme provider.
+ */
 import type { Metadata } from 'next'
 import { GeistSans } from 'geist/font/sans'
 import { GeistMono } from 'geist/font/mono'
