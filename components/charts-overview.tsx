@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Overview charts visualizing genetic disorder categories and distributions.
+ */
 
 import { disorders } from "@/data/disorders"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
