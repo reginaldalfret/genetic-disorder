@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Search input and category filter controls for browsing disorders.
+ */
 
 import Fuse from "fuse.js"
 import { useMemo, useState, useEffect } from "react"
