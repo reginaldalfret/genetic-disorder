@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Shared className merging utility helper.
+ */
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
 
