@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Custom React hook for persisting bookmarked disorders in localStorage.
+ */
 
 import useSWR from "swr"
 
