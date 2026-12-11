@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Card component displaying disorder summary, symptoms, management, and bookmark toggle.
+ */
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
