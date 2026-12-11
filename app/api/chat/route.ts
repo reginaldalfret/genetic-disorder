@@ -1,3 +1,6 @@
+/**
+ * @fileoverview API route handler for the genetic disorder AI chat endpoint.
+ */
 import { type NextRequest, NextResponse } from "next/server"
 import { generateText } from "ai"
 import { xai } from "@ai-sdk/xai"
