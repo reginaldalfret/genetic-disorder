@@ -1,4 +1,7 @@
 'use client'
+/**
+ * @fileoverview Client theme provider wrapping next-themes configuration.
+ */
 
 import * as React from 'react'
 import {
