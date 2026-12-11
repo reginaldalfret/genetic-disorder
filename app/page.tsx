@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Main landing page composing hero, search, symptom checker, charts, and chat.
+ */
 
 import { useMemo } from "react"
 
